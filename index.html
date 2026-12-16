@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csopened</title>
+<meta name="description" content="csopened — todos mis proyectos en un solo sitio: tecnología, música, náutica y aprendizaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#121821; --line:#1f2a36; --text:#e6edf3; --muted:#8b98a5;
+    --accent:#3ddc97; --accent2:#4fa3ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.5;
+    background-image:radial-gradient(circle at 20% 0%,rgba(61,220,151,.08),transparent 40%),
+                     radial-gradient(circle at 90% 30%,rgba(79,163,255,.07),transparent 40%);}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+
+  header{padding:72px 0 40px;text-align:center}
+  .logo{font-family:"JetBrains Mono",monospace;font-size:clamp(2.4rem,8vw,4.2rem);font-weight:700;letter-spacing:-1px}
+  .logo span{color:var(--accent)}
+  .cursor{display:inline-block;width:.55em;height:1em;background:var(--accent);vertical-align:-0.12em;margin-left:4px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .tag{color:var(--muted);margin-top:12px;font-size:1.1rem}
+  .social{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+  .social a{border:1px solid var(--line);background:var(--panel);padding:8px 14px;border-radius:999px;font-size:.9rem;transition:.2s}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+
+  h2{font-family:"JetBrains Mono",monospace;font-size:1rem;color:var(--accent);margin:40px 0 16px}
+  h2::before{content:"$ ";color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .icon{font-size:1.8rem}
+  .card h3{font-size:1.15rem}
+  .card p{color:var(--muted);font-size:.95rem;flex:1}
+  .chip{align-self:flex-start;font-family:"JetBrains Mono",monospace;font-size:.75rem;color:var(--accent2);border:1px solid var(--line);padding:2px 8px;border-radius:6px}
+  .soon{opacity:.7;border-style:dashed}
+  .soon:hover{transform:none;border-color:var(--line)}
+  .go{font-weight:600;color:var(--accent);font-size:.9rem}
+
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:60px 0 40px;font-family:"JetBrains Mono",monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">cs<span>opened</span><span class="cursor"></span></div>
+    <p class="tag">Tecnología, música, mar y aprendizaje. Todo lo que construyo, en un solo sitio.</p>
+    <nav class="social">
+      <a href="https://www.youtube.com/@CsopenED" target="_blank">▶ YouTube</a>
+      <a href="https://open.spotify.com/intl-es/artist/6JxuQjoZJ5F9sh6VX4QhiG" target="_blank">♫ Spotify</a>
+      <a href="https://github.com/CSopenED" target="_blank">⌘ GitHub</a>
+    </nav>
+  </header>
+
+  <h2>proyectos</h2>
+  <section class="grid">
+
+    <a class="card" href="https://marianajuliaboat.netlify.app" target="_blank">
+      <div class="icon">⛵</div>
+      <span class="chip">náutica</span>
+      <h3>Mariana Julia</h3>
+      <p>Alquiler de barco en Gran Canaria. Salidas, precios y reservas.</p>
+      <span class="go">Ver más →</span>
+    </a>
+
+    <a class="card" href="https://aprendechinogratis.netlify.app" target="_blank">
+      <div class="icon">汉</div>
+      <span class="chip">app</span>
+      <h3>HanziLearn</h3>
+      <p>App para aprender chino paso a paso, de forma sencilla.</p>
+      <span class="go">Probar →</span>
+    </a>
+
+    <a class="card" href="https://open.spotify.com/intl-es/artist/6JxuQjoZJ5F9sh6VX4QhiG" target="_blank">
+      <div class="icon">🎧</div>
+      <span class="chip">música</span>
+      <h3>Bambatz</h3>
+      <p>Mi proyecto musical. Escúchalo en Spotify y otras plataformas.</p>
+      <span class="go">Escuchar →</span>
+    </a>
+
+    <a class="card" href="https://www.youtube.com/@CsopenED" target="_blank">
+      <div class="icon">📺</div>
+      <span class="chip">canal</span>
+      <h3>Canal csopened</h3>
+      <p>Cursos, directos de música hacking y vídeos de todo un poco.</p>
+      <span class="go">Ver canal →</span>
+    </a>
+
+    <a class="card" href="https://hackinguidextended.netlify.app" target="_blank">
+      <div class="icon">&gt;_</div>
+      <span class="chip">ciberseguridad</span>
+      <h3>HackerGuide</h3>
+      <p>Base de conocimiento hacker con estética de terminal.</p>
+      <span class="go">Abrir →</span>
+    </a>
+
+    <a class="card" href="https://github.com/CSopenED" target="_blank">
+      <div class="icon">⌘</div>
+      <span class="chip">código</span>
+      <h3>GitHub</h3>
+      <p>Mis proyectos de código abierto, herramientas y experimentos.</p>
+      <span class="go">Ver repos →</span>
+    </a>
+
+    <div class="card soon">
+      <div class="icon">🧭</div>
+      <span class="chip">linux · IA</span>
+      <h3>Timonel OS</h3>
+      <p>Distro Linux basada en Debian con escritorio de widgets de IA.</p>
+      <span class="go" style="color:var(--muted)">Próximamente</span>
+    </div>
+
+  </section>
+
+  <footer>© <span id="y"></span> csopened · hecho a mano, alojado gratis en GitHub Pages</footer>
+</div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
